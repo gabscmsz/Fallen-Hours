@@ -49,7 +49,7 @@ Durante sua jornada, encontre itens colecionáveis, descubra segredos escondidos
 **Projeto desenvolvido por:**
 - Gabriella Souza
 - Ana Luíza Souza Rodrigues
-- 
+  
 <br>
 
 **Projeto desenvolvido para a Disciplina de Desenvolvimento de Games**
