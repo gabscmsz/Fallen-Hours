@@ -1,11 +1,8 @@
-﻿# Fallen Hours
-
+# Fallen Hours
 
 Embarque em uma aventura de plataforma 2D apresentada em pixel art. Explore cenários, percorra diferentes caminhos e enfrente obstáculos que desafiam suas habilidades e sua precisão.
 
-
 Durante sua jornada, encontre itens colecionáveis, descubra segredos escondidos e explore cada canto do ambiente.
-
 
 ## Controles
 
@@ -43,13 +40,17 @@ Durante sua jornada, encontre itens colecionáveis, descubra segredos escondidos
   <img src="https://github.com/user-attachments/assets/15682718-b950-4f23-bcbb-15466d295a16" width="49%" alt="Gameplay">
 </p>
 
+## Tecnologias utilizadas
+
+- Unreal Engine 4.27
+- Blueprints
+- Pixel Art
 
 ## Créditos
 
-**Projeto desenvolvido por:**
+**Desenvolvido por:**
+
 - Gabriella Souza
 - Ana Luíza Souza Rodrigues
-  
-<br>
 
-**Projeto desenvolvido para a Disciplina de Desenvolvimento de Games**
+**Projeto desenvolvido na disciplina de extensão "Desenvolvimento de Games".**
